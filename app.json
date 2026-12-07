@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "GymLog",
+    "slug": "gymlog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.thuongdo.gymlog",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "enableRemoteNotifications": false
+        }
+      ],
+      "expo-font",
+      "expo-sharing",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "GymLog thêm lịch tập của bạn vào app Lịch.",
+          "remindersPermission": "GymLog thêm lời nhắc đi tập vào app Lời nhắc."
+        }
+      ],
+      [
+        "@kingstinct/react-native-healthkit",
+        {
+          "NSHealthShareUsageDescription": "GymLog đọc nhịp tim, calo, giấc ngủ và buổi tập từ Apple Watch để tính chỉ số tập luyện.",
+          "NSHealthUpdateUsageDescription": "GymLog ghi buổi tập và cân nặng của bạn vào app Sức khoẻ.",
+          "background": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "268cd689-28b5-42fc-a588-c3030a218534"
+      }
+    }
+  }
+}
